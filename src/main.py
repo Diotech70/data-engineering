@@ -1,3 +1,4 @@
+import os
 import logging
 from datetime import datetime
 
@@ -16,6 +17,8 @@ def process_data():
     return total
 
 def main():
+    env = os.getenv('APP_ENV','unknown')
+    logging.info(f'Running in environment: {env}')
     try:
        result = process_data()
        print(f'Processing successfully. Result = {result}')
