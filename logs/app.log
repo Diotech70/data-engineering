@@ -1,0 +1,13 @@
+2025-12-19 11:39:04,738 - INFO - Data processing started
+2025-12-19 11:39:04,738 - INFO - Total calculated: 100
+2025-12-19 11:39:04,739 - INFO - process completed successfully
+2025-12-19 11:40:40,066 - INFO - Data processing started
+2025-12-19 11:40:40,067 - ERROR - Error occured: name 'valueError' is not defined
+2025-12-19 11:42:21,908 - INFO - Data processing started
+2025-12-19 11:42:21,910 - INFO - Total calculated: 250
+2025-12-19 11:42:21,911 - INFO - process completed successfully
+2025-12-19 11:43:09,619 - INFO - Data processing started
+2025-12-19 11:43:09,620 - ERROR - Error occured: name 'valueError' is not defined
+2025-12-19 11:44:44,145 - INFO - Data processing started
+2025-12-19 11:44:44,146 - INFO - Total calculated: 190
+2025-12-19 11:44:44,147 - INFO - process completed successfully
